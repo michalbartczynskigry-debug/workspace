@@ -250,3 +250,4 @@ environment variable:
 ```bash
 export GEMINI_CLI_WORKSPACE_FORCE_FILE_STORAGE=true
 ```
+
